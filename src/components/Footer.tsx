@@ -258,16 +258,8 @@ export const Footer: React.FC = () => {
           <div className="text-center md:text-right text-[11px] text-slate-400">
             <p>&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. All rights reserved.</p>
             <p className="mt-0.5">
-              Developed by{' '}
-              <a
-                href="https://main.webmakerit.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-bold text-[#0A8F6A] hover:underline inline-flex items-center space-x-0.5"
-              >
-                <span>WMIT</span>
-                <ExternalLink className="w-3 h-3 ml-0.5" />
-              </a>
+              {' '}
+              <a href="#" className="wmit-popup-trigger hover:text-white underline transition-colors" target="_blank" rel="noopener noreferrer">Developed by WMIT</a>
             </p>
           </div>
         </div>
